@@ -13,7 +13,8 @@ const Navbar = ({ setShowLogin }) => {
   return (
     <div className="navbar">
       <Link to="/">
-        <img src={assets.logo} alt="logo" className="logo" />
+        {/* <img src={assets.logo} alt="logo" className="logo" /> */}
+        <h2 className="navbar-heading">DesertByte Demo</h2>
       </Link>
       <ul className="navbar-menu">
         <Link
@@ -38,7 +39,7 @@ const Navbar = ({ setShowLogin }) => {
           Mobile App
         </a>
         <a
-          href="#footer"
+          href="#contact"
           onClick={() => setMenu("contact-us")}
           className={menu === "contact-us" ? "active" : ""}
         >

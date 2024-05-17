@@ -9,7 +9,8 @@ const Footer = () => {
     <footer id="footer">
       <div className="footer-content">
         <div className="footer-content-left">
-          <img src={assets.logo} alt="logo" />
+          {/* <img src={assets.logo} alt="logo" /> */}
+          <h2>DesertByte Demo</h2>
           <p>
             Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit
             ratione fugiat vitae quisquam dolores sint id, nisi veniam
@@ -17,13 +18,13 @@ const Footer = () => {
             Porro iste beatae maxime voluptatem?
           </p>
           <div className="footer-social-icons">
-            <a href="https://www.facebook.com">
+            <a href="https://www.facebook.com/profile.php?id=61558314994594&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">
               <img src={assets.facebook_icon} alt="facebook" />
             </a>
-            <a href="https://www.twitter.com">
+            <a href="https://twitter.com/desertbyteqa" target="_blank" rel="noopener noreferrer">
               <img src={assets.twitter_icon} alt="twitter" />
             </a>
-            <a href="https://www.linkedin.com">
+            <a href="https://www.linkedin.com/company/desertbyte/" target="_blank" rel="noopener noreferrer">
               <img src={assets.linkedin_icon} alt="linkedin" />
             </a>
           </div>
@@ -40,13 +41,13 @@ const Footer = () => {
         <div className="footer-content-right">
           <h2>GET IN TOUCH</h2>
           <ul>
-            <li>+1-123-456-7890</li>
-            <li>contact@tomato.com</li>
+            <li>+974 70165182</li>
+            <li>sales@desertbyte.qa support@desertbyte.qa</li>
           </ul>
         </div>
       </div>
       <hr />
-      <p className="footer-copyright">Copyright 2024 © Tomato.com</p>
+      <p className="footer-copyright">Copyright 2024 © DesertByte IT Solutions</p>
     </footer>
   );
 };

@@ -126,3 +126,14 @@
     display: none;
   }
 }
+
+.navbar-heading{
+  color: #ff6347;
+  font-size: 2rem
+}
+
+@media (max-width: 750px){
+  .navbar-heading{
+    font-size: larger;
+  }
+}

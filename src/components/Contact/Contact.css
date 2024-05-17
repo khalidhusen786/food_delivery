@@ -1,0 +1,109 @@
+@import url(//fonts.googleapis.com/css?family=Montserrat:300,400,500);
+.contact3 {
+  font-family: "Montserrat", sans-serif;
+  margin-top: 100px;
+  color: #1649b7;
+  background-color:rgb(219, 180, 180);
+  font-weight: 300;
+  /* box-shadow: 0 8px 12px 7px rgba(1, 39, 124, 0.16); */
+}
+
+.contact3 h1,
+.contact3 h2,
+.contact3 h3,
+.contact3 h4,
+.contact3 h5,
+.contact3 h6 {
+  color: #3e4555;
+}
+
+.contact3 .font-weight-medium {
+  font-weight: 500;
+}
+
+.contact3 .card-shadow {
+  -webkit-box-shadow: 0px 0px 30px rgba(115, 128, 157, 0.1);
+  box-shadow: 0px 0px 30px rgba(115, 128, 157, 0.1);
+}
+
+.contact3 .btn-danger-gradiant {
+  background: #ff4d7e;
+  background: -webkit-linear-gradient(legacy-direction(to right), #ff4d7e 0%, #ff6a5b 100%);
+  background: -webkit-gradient(linear, left top, right top, from(#ff4d7e), to(#ff6a5b));
+  background: -webkit-linear-gradient(left, #ff4d7e 0%, #ff6a5b 100%);
+  background: -o-linear-gradient(left, #ff4d7e 0%, #ff6a5b 100%);
+  background: linear-gradient(to right, #ff4d7e 0%, #ff6a5b 100%);
+}
+
+.contact3 .btn-danger-gradiant:hover {
+  background: #ff6a5b;
+  background: -webkit-linear-gradient(legacy-direction(to right), #ff6a5b 0%, #ff4d7e 100%);
+  background: linear-gradient(to right, #ff6a5b, #ff4d7e);
+  background: -webkit-linear-gradient(left, #ff6a5b 0%, #ff4d7e 100%);
+  background: -o-linear-gradient(left, #ff6a5b 0%, #ff4d7e 100%);
+  background: linear-gradient(to right, #ff6a5b 0%, #ff4d7e 100%);
+}
+
+
+/*    styling for the social media icons */
+
+  
+  .btn {
+    background-color: transparent;
+    border: none;
+    /* border-radius: 50%; */
+    transition: background-color 0.3s ease;
+    margin: 0px 10px;
+  }
+  
+  .btn:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  
+  .btn:focus {
+    outline: none;
+  }
+  
+  .facebook {
+    color: #3b5998; /* Facebook blue */
+  }
+  
+  .instagram {
+    color: #c13584; /* Instagram pink */
+  }
+  
+  .linkedin {
+    color: #0077b5; /* LinkedIn blue */
+  }
+  
+  .whatsapp {
+    color: #25d366; /* WhatsApp green */
+  }
+  
+  /* Responsive styles */
+  @media (max-width: 768px) {
+    .social-btns {
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+    }
+    .card-shadow{
+        margin-right: 0px;
+    }
+
+    .card-shadow iframe{
+        max-width: 100%;
+        object-fit: contain;
+       
+    }
+  }
+
+  .custome-contact{
+    margin-left: 7rem;
+  }
+
+  @media (max-width: 768px) {
+    .custome-contact {
+      margin-left: auto;
+    }
+  }
