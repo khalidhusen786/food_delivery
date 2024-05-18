@@ -7,7 +7,6 @@ import PlaceOrder from "./pages/PlaceOrder/PlaceOrder";
 import Footer from "./components/Footer/Footer";
 import LoginPopup from "./components/LoginPopup/LoginPopup";
 import { TypeAnimation } from 'react-type-animation';
-import { Typist } from 'react-typist';
 import gifImage from './assets/gif.png'
 
 const App = () => {
